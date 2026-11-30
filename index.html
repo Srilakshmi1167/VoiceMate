@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoiceMate - Inclusive Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🎓 VoiceMate</h1>
+            <p>Learn by speaking. Learn in your language.</p>
+        </header>
+
+        <section class="card">
+            <h2>Ask your doubt</h2>
+            <p>Speak in English or Telugu</p>
+
+            <textarea id="questionInput"
+                placeholder="Type your question here..."></textarea>
+
+            <div class="buttons">
+                <button id="micBtn">🎤 Start Speaking</button>
+                <button id="askBtn">Get Explanation</button>
+            </div>
+
+            <div id="answerBox" class="answer"></div>
+
+            <button id="listenBtn" class="listen">
+                🔊 Listen to Explanation
+            </button>
+        </section>
+
+        <section class="card">
+            <h2>Practice Quiz</h2>
+            <p id="quizQuestion">What is a loop in Java?</p>
+
+            <div id="quizOptions">
+                <button class="option" data-answer="0">A variable</button>
+                <button class="option" data-answer="1">Repeating statements</button>
+                <button class="option" data-answer="2">A class</button>
+            </div>
+
+            <p id="quizFeedback"></p>
+        </section>
+
+        <footer>
+            Made with ❤️ for Inclusive Education
+        </footer>
+    </div>
+
+</body>
+</html>
